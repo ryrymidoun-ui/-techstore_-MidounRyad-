@@ -1,0 +1,8 @@
+# VS Code
+.vscode/
+# OS
+.DS_Store
+Thumbs.db
+# Futures dépendances
+node_modules/
+dist/
